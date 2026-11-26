@@ -36,13 +36,13 @@ sudo docker build -t codealpha-webserver:1.0 .
 
 ## Run Docker Container
 ```bash
-sudo docker run -d --name codealpha-web -p 8080:80 codealpha-webserver:1.0
+sudo docker run -d --name codealpha-web-v2 -p 8081:80 codealpha-webserver:1.0
 ```
 
 ## Access the Website
 Open the following URL in a browser:
 
-`http://localhost:8080`
+http://localhost:8081
 
 The custom CodeAlpha webpage should appear.
 
@@ -70,7 +70,7 @@ sudo docker inspect --format='{{.State.Status}}' codealpha-web
 
 Test HTTP response:
 ```bash
-curl -I http://localhost:8080
+curl -I http://localhost:8081
 ```
 
 ## Results
@@ -106,3 +106,9 @@ CodeAlpha - DevOps Internship
 
 ### 5. Docker Logs
 ![Docker Logs](screenshots/Docker-Logs.png)
+
+### 6. Updated Website Deployment (Port 8081)
+![Updated Docker Website](screenshots/Docker_Website_8081.png)
+
+### 7. Updated Container Status
+![Updated Container Status](screenshots/Docker_Container_Status.png)
